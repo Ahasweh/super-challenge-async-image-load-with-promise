@@ -1,0 +1,15 @@
+#img-container{
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    background-color: aquamarine;
+    width: 1000px;
+    flex-wrap: wrap;
+}
+
+img{
+    width: 300px;
+}
